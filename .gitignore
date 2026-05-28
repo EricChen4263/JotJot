@@ -16,3 +16,6 @@ xcuserdata/
 # 编辑器与工具
 .vscode/
 .workbuddy/
+
+# 图标设计源目录（源素材与 Sources/JotJotApp/Assets.xcassets/AppIcon.appiconset/ 内副本重复，不入库）
+icon/
