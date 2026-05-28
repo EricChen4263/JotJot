@@ -34,21 +34,33 @@ public struct AppShellView: View {
             NavigationStack {
                 HomeView()
             }
+            #if os(iOS)
+            .toolbar(.hidden, for: .tabBar)
+            #endif
             .tag(Tab.home)
 
             NavigationStack {
                 StatisticsView()
             }
+            #if os(iOS)
+            .toolbar(.hidden, for: .tabBar)
+            #endif
             .tag(Tab.stats)
 
             NavigationStack {
                 TransactionListView()
             }
+            #if os(iOS)
+            .toolbar(.hidden, for: .tabBar)
+            #endif
             .tag(Tab.transactions)
 
             NavigationStack {
                 BudgetView()
             }
+            #if os(iOS)
+            .toolbar(.hidden, for: .tabBar)
+            #endif
             .tag(Tab.budget)
         }
         .safeAreaInset(edge: .bottom, spacing: 0) {
