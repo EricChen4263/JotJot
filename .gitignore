@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# XcodeGen 生成物（单一来源为 project.yml，本地用 xcodegen generate 生成）
+*.xcodeproj/
+
+# 编辑器与工具
+.vscode/
+.workbuddy/
